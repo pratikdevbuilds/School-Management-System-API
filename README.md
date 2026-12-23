@@ -244,10 +244,6 @@ http://127.0.0.1:8000/redoc
 
 ![Authorization](images/authorization.png)
 
-## Authorized User
-
-![Authorized](images/authorize.png)
-
 ---
 
 # 🗃 Database
